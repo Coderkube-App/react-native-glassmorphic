@@ -10,7 +10,7 @@
     "src"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "npm run build"
   },
   "keywords": [
@@ -32,6 +32,7 @@
   "devDependencies": {
     "@types/react": "^18.0.0",
     "@types/react-native": "^0.73.0",
+    "node-fetch": "^3.3.2",
     "react": "18.2.0",
     "react-native": "0.74.1",
     "typescript": "^5.4.0"
